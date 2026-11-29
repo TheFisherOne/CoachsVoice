@@ -13,7 +13,7 @@ I did a number of experiments and was unable to make 2 headsets work reliably on
 ### Ethernet vs Wifi
 I had a lot of trouble running WiFi and Bluetooth on the same device. This is even when I used the onboard Wifi radio on the Raspberry Pi, and a USB radio for the Bluetooth.
 ### Bluetooth 5.2
-Older versions of Bluetooth did not work well in headset mode. It seems that most of the Bluetooth headsets are being used to listen to music. I did find out that there is more than one version of Raspberry Pi Zero 2W, one of them has a newer bluetooth radio, but I found it unstable.
+Older versions of Bluetooth did not work well in headset mode. It seems that most of the Bluetooth headsets are being used to listen to music. I did find out that there is more than one version of Raspberry Pi Zero 2W, one of them has a newer bluetooth radio, but I found both to be unstable. So I used a USB dongle with Bluetooth 5.2
 - Older: Broadcom BCM43436S Bluetooth 4.1
 - Newer: Broadcom BCM43436P Bluetooth 4.2
 
@@ -24,7 +24,7 @@ Older versions of Bluetooth did not work well in headset mode. It seems that mos
  - I attempted to use a different wall adapter ALSO rated at 5VDC and it generated SMOKE. This other adapter produced 5.7VDC. Hard to believe that the Ethernet switch couldn't handle 1V overvoltage, but then it is a cheap switch.
 
 ## Hardware 
-### Per headset stuff (Qunatity 3)
+### Per headset stuff (Quantity 3)
 - Raspberry PI Zero 2w https://www.amazon.ca/dp/B09LH5SBPS 
 - Short Ethernet cable https://www.amazon.ca/dp/B0BZR8GXFW CableCreation CAT6 Ethernet Cable 360° Rotation 0.82 Feet/0.25M
 - Micro USB Hub with Ethernet https://www.amazon.ca/dp/B0FF9NDWKH Micro USB OTG Hub with Ethernet, 3-Port USB 2.0 Adapter | 10/100M Ethernet, 3x USB 2.0
