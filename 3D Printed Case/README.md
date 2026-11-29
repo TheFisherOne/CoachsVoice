@@ -15,4 +15,13 @@ I used a docker container that I made a long time ago for my 3d design work. It 
 II included the notebook file plus a text version of just the python code. 
 
 ## Cover
-The Cover is reatively simple, it is designed to be a simple C clam shell with 3 sides that fits over the main fram and locks in place. THe 
+The Cover is reatively simple, it is designed to be a simple C clam shell with 3 sides that fits over the main fram and locks in place. The sides were rotated 3 degrees inward so that they hold tight with that spring effect when you place it on. 
+Supports are needed for the print although they are minimized by printing it with the top side down (rotate 180 degrees) and the 2 walls vertical. The only supports are to support the 2 lips that help lock the cover in place.
+The logo also has to be rotated 180 degrees and centered. The height of the logo is not that important, you can make it smaller by scalling in the Z direction. If you don't have a 2 color 3D printer you can just skip the logo or do a difference.
+I printed in PLA with a 0.4 mm nozzle and a 0.2mm layer height, using standard supports. This is fairly generic. Obviously the colors do not matter.
+See the file cover.obj, this format is compatible with most slicers.
+
+## Coach (main box)
+The main box is quite complicated. At the bottom is a holder for an Ethernet switch and above it are holders to hold the 3 Raspberry PIs and 3 USB/Ethernet hubs. I avoided using any screws. There is also a cutout to hold a 5.5mm plug for the 5V power.
+
+See the file coach3.obj
