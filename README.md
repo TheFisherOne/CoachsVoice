@@ -31,6 +31,7 @@ Older versions of Bluetooth did not work well in headset mode. It seems that mos
 - Bluetooth 5.3 Dongle https://www.amazon.ca/dp/B09DMP6T22 TP-Link USB Bluetooth Adapter for PC, Bluetooth 5.3 Dongle Receiver (UB500)
   - Alternate (cheaper) Headset https://www.amazon.ca/dp/B0BKSZHJVR
 - Shokz Headset https://www.amazon.ca/dp/B09BVZ22H8 SHOKZ OpenMove Open Ear Bone Conduction Headphones, Grey, Sweat Resistant
+- Cheaper Headset https://www.amazon.ca/dp/B0BKSZHJVR MONODEAL Bone Conduction Headphones with Mic, BT 5.3 Open Ear Headphones with Noise-Canceling Boom Microphone,
 
 ### Power Supply Stuff
 - https://www.amazon.ca/dp/B0GYM8B3P1 AC100-240V to DC 5V 10A 50W Power Supply Adapter Converter Transformer with 5.5 x 2.5mm Plug
