@@ -1,0 +1,137 @@
+l
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="talkkonnect/xml">
+  <accounts>
+    <account name="talk2" default="true">
+      <serverandport>mumble:64738</serverandport>
+      <username>talk1</username>
+      <password></password>
+      <insecure>true</insecure>
+      <register>false</register>
+      <certificate></certificate>
+      <channel></channel>
+      <ident>Black1</ident>
+      <listentochannels>
+        <!-- optional: extra channels to listen to -->
+      </listentochannels>
+      <tokens enabled="false">
+      </tokens>
+      <voicetargets>
+        <id value="0">
+          <users>
+          </users>
+          <channels>
+          </channels>
+        </id>
+      </voicetargets>
+    </account>
+  </accounts>
+
+  <global>
+    <software>
+      <settings>
+        <singleinstance>true</singleinstance>
+        <outputdevice>Speaker</outputdevice>
+        <outputdeviceshort>Speaker</outputdeviceshort>
+        <outputvolcontroldevice>Speaker</outputvolcontroldevice>
+        <outputmutecontroldevice>Speaker</outputmutecontroldevice>
+        <logfilenameandpath>/var/log/talkkonnect.log</logfilenameandpath>
+        <logging>screenwithlineno</logging>
+        <loglevel>info</loglevel>
+        <cancellablestream>true</cancellablestream>
+        <streamonstart>false</streamonstart>
+        <streamafterstart>5</streamafterstart>
+        <streamsendmessage>false</streamsendmessage>
+        <txonstart>false</txonstart>
+        <txafterstart>5</txafterstart>
+        <simplexwithmute>false</simplexwithmute>
+        <txcounter>false</txcounter>
+        <nextserverindex>0</nextserverindex>
+        <repeattxtimes>5</repeattxtimes>
+        <repeattxdelay>1</repeattxdelay>
+        <txlockout>false</txlockout>
+        <listentochannelsonstart>true</listentochannelsonstart>
+      </settings>
+
+      <autoprovisioning enabled="false">
+        <tkid/>
+        <url></url>
+        <savefilepath></savefilepath>
+        <savefilename></savefilename>
+      </autoprovisioning>
+
+      <beacon enabled="false">
+      </beacon>
+
+      <tts enabled="false">
+        <volumelevel>10</volumelevel>
+        <language>en</language>
+      </tts>
+
+      <smtp enabled="false">
+      </smtp>
+
+      <sounds>
+        <sound event="joinedchannel" file="" volume="10" blocking="false" enabled="false"/>
+        <sound event="leftchannel" file="" volume="10" blocking="false" enabled="false"/>
+        <sound event="message" file="" volume="10" blocking="false" enabled="false"/>
+        <sound event="rogerbeep" file="" volume="50" blocking="false" enabled="false"/>
+        <sound event="stream" file="" volume="50" blocking="false" enabled="false"/>
+        <input enabled="false">
+        </input>
+      </sounds>
+
+      <remotecontrol>
+        <http listenport="9090" enabled="true">
+          <command action="displaymenu" funcparamname="" message="Display Menu" enabled="true"/>
+          <command action="channelup" funcparamname="" message="Channel Up" enabled="true"/>
+          <command action="channeldown" funcparamname="" message="Channel Down" enabled="true"/>
+          <command action="starttransmitting" funcparamname="" message="Start Transmitting" enabled="true"/>
+          <command action="stoptransmitting" funcparamname="" message="Stop Transmitting" enabled="true"/>
+        </http>
+      </remotecontrol>
+    </software>
+
+    <hardware targetboard="pc">
+      <ledstripenabled>false</ledstripenabled>
+      <voiceactivitytimermsecs>200</voiceactivitytimermsecs>
+
+      <io>
+        <gpioexpander enabled="false">
+        </gpioexpander>
+        <max7219 max7219cascaded="1" spibus="0" spidevice="0" brightness="7" enabled="false"/>
+        <pins>
+          <!-- all GPIO disabled -->
+        </pins>
+      </io>
+
+      <heartbeat enabled="false">
+      </heartbeat>
+
+      <lcd enabled="false">
+      </lcd>
+
+      <oled enabled="false">
+      </oled>
+
+      <gps enabled="false">
+      </gps>
+
+      <panicfunction enabled="false">
+      </panicfunction>
+
+      <audiorecordfunction enabled="false">
+      </audiorecordfunction>
+
+      <usbkeyboard enabled="false">
+      </usbkeyboard>
+
+      <keyboard>
+        <!-- optional: you can enable simple TX keys later if needed -->
+      </keyboard>
+    </hardware>
+
+    <multimedia>
+    </multimedia>
+  </global>
+</document>

@@ -1,0 +1,14 @@
+[Unit]
+Description=talKKonnect Mumble Transceiver
+After=pipewire.service wireplumber.service bluetooth.target network-online.target
+Wants=pipewire.service wireplumber.service network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/talkkonnect/bin
+ExecStart=/home/talkkonnect/bin/talkkonnect
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
