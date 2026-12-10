@@ -14,7 +14,7 @@ Using a standard program and the raspberry PI Imager software. Note: I could not
 The first time it is installed in the PI and powered up it seems to take a while to initialize, this install requires access to the internet
 - sleep 180
 - ssh pro@headset1 (you might need to use headset1.local or headset1.localdomain or the IP address if you can figure it out from your router)
-'''
+```
 sudo apt update
 sudo apt install bluetooth bluez bluez-tools pipewire pipewire-pulse wireplumber pipewire-audio pulseaudio-utils
 #disable the on board Bluetooth and wifi controller
@@ -47,7 +47,7 @@ Ctrl-X y enter
 sudo nmtui
 
 sudo reboot   (important)
-'''
+```
 # configure
 - sudo rfkill unblock bluetooth
 - bluetoothctl
@@ -61,20 +61,20 @@ sudo reboot   (important)
   - ctrl-d
 
 At this point "wpctl status" should show your headset as a device and a sink (good for listening to music)
-'''
+```
 pactl list short | grep bluez_card
 79	bluez_card.25_11_07_00_08_B4	module-bluez5-device.c
 
 pactl set-card-profile bluez_card.25_11_07_00_08_B4 headset-head-unit
 # now it should be listed as Device, Sink and Source
 
-'''
+```
 
 # install talkkonnext
 This takes a long time as it has to be compiled. In order to compile it you have to extend RAM space using swap and make a bigger swap space.
 Note: all of these commands have to be run as root which is why the sudo su - is run first!!
 
-'''
+```
 sudo su -
 
 fallocate -l 2G /var/tmp/tempswap
@@ -105,10 +105,10 @@ usermod -aG bluetooth talkkonnect
 usermod -s /bin/bash talkkonnect
 sudo -u pro mkdir -p /home/pro/.config/systemd/user
 
-'''
+```
 
 Setup talkkonnect as a service
-'''
+```
 #transfer in the service file 
 sftp
 sftp> cd .config/systemd/user
@@ -122,7 +122,7 @@ sftp> put talkkonnect.xml
 sudo chown pro:pro /home/pro/.config/systemd/user/talkkonnect.service
 sed -i "s/talk2/$(uname -n-)/g" /home/talkkonnect/gocode/src/github.com/talkkonnect/talkkonnect/talkkonnect.xml
 
-'''
+```
 
 Make sure the talkkonnect files are owned by pro user:
 - sudo chown -R pro:pro /home/talkkonnect
