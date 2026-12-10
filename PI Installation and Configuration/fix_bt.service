@@ -1,0 +1,19 @@
+[Unit]
+Description=Reset USB Bluetooth dongle if missing
+After=bluetooth.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/fix-bt.sh
+
+Create a systemd timer (/etc/systemd/system/fix-bt.timer) to check periodically 
+sudo vi /etc/systemd/system/fix-bt.timer
+[Unit]
+Description=Run Bluetooth check periodically
+
+[Timer]
+OnActiveSec=15s
+OnUnitActiveSec=1m
+
+[Install]
+WantedBy=bluetooth.target
