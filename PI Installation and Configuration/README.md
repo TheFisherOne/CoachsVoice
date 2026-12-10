@@ -1,5 +1,8 @@
 # install the base 64 bit Raspberry PI OS
-Using a standard program and the raspberry PI Imager software. Note: I could not install the Lite version because it leaves out bluetooth stuff that are necessary:
+Using a standard program and the raspberry PI Imager software. Note: I could not install the Lite version because it leaves out bluetooth stuff that are necessary. https://www.raspberrypi.com/software/
+```
+sudo apt install rpi-imager
+```
 - sudo ./imager_2.0.7_amd64.AppImage
 - Raspberry Pi Zero 2 W
 - Raspberry Pi OS (64 bit)
