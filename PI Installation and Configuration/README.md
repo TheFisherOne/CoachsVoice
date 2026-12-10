@@ -134,3 +134,18 @@ Make sure the talkkonnect files are owned by pro user:
 - systemctl --user enable talkkonnect
 - systemctl --user start talkkonnect
 - systemctl --user status talkkonnect
+
+# Fix Bluetooth script
+It was found that sometimes on power up and rarely while in operation bluetooth would stop working and the following script would make sure that the bluetooth controller was powered up and that the headset was connected. Note that this depends on the file /home/pro/.config/headset_mac be configured with the unique MAC address of the headset for each PI.
+```
+echo 25:11:07:00:08:B4 >/home/pro/.config/headset_mac
+```
+
+Use sftp to transfer the files: /usr/local/bin/fix-bt.sh and /etc/systemd/system/fix-bt.service
+```
+sudo chmod +x /usr/local/bin/fix-bt.sh
+sudo systemctl daemon-reload
+sudo systemctl enable --now fix-bt.timer
+
+```
+
